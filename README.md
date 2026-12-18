@@ -188,7 +188,7 @@ The theme’s early development drew inspiration from the following sources, for
 ## Feedbacks & suggestions
 
 - Create an issue or PR at [the project page](https://github.com/mustakshif/Asri/)
-- Send an email to mustakshif@icloud.com
+- Send an email to layup.airtime.2t@icloud.com
 
 <!--## Star History
 
